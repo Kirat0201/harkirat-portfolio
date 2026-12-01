@@ -1,4 +1,4 @@
-# Kirat’s portfolio
+# Kirat’s portfolio (http://harkiratsingh.tech/)
 
 A personal portfolio featuring selected software projects, open-source contributions, and an interactive koi pond.
 
